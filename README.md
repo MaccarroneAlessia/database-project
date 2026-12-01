@@ -1,7 +1,9 @@
 # database-project
 
-### Project report :
-https://docs.google.com/presentation/d/1cMVPjF0AZqicDH3ZbJ3HvmyrWora0he0QCBW3J7WFGU/edit?usp=sharing
+### Documentation
+
+- [Project report (PDF)](docs/relazioneProgetto_laGestioneDiB%26B.pdf)
+- [UML diagram (PDF)](docs/uml_b%26b.pdf)
 
 ## What's in it
 The following repository contains a database design for the management of a Bed and Breakfast.
